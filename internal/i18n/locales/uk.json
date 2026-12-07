@@ -645,6 +645,14 @@
         "http": "запустити HTTP-транспорт за адресою (напр. 127.0.0.1:8080); за замовчуванням — stdio. MCP-шар не має автентифікації — тримайте порт локальним",
         "http_token": "вимагати цей bearer-токен на HTTP-транспорті (Authorization: Bearer <token>); обов'язковий для не-loopback адрес. Запасна env-змінна: DISCODRIVE_HTTP_TOKEN",
         "lang": "мова виводу (en/de/es/fr/ru/sr/uk); за замовчуванням — з середовища"
+      },
+      "usage": {
+        "tagline": "dd-mcp — MCP-сервер DiscoDrive (stdio або HTTP).",
+        "server_line": "  dd-mcp [прапорці]              запустити MCP-сервер",
+        "command_line": "  dd-mcp <команда> [прапорці]    налаштування доступу (вхід, реєстрація в Claude)",
+        "server_flags_label": "Прапорці сервера:",
+        "more": "`dd-mcp <команда> -h` — подробиці щодо команди.",
+        "version": "показати версію та вийти"
       }
     },
     "instructions": {

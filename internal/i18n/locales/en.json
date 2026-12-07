@@ -645,6 +645,14 @@
         "http": "start the HTTP transport on an address (e.g. 127.0.0.1:8080); default: stdio. The MCP layer has no authentication — keep the port local",
         "http_token": "require this bearer token on the HTTP transport (Authorization: Bearer <token>); mandatory for non-loopback addresses. Fallback env: DISCODRIVE_HTTP_TOKEN",
         "lang": "output language (en/de/es/fr/ru/sr/uk); default: from the environment"
+      },
+      "usage": {
+        "tagline": "dd-mcp — the DiscoDrive MCP server (stdio or HTTP).",
+        "server_line": "  dd-mcp [flags]              run the MCP server",
+        "command_line": "  dd-mcp <command> [flags]    set up access (log in, register in Claude)",
+        "server_flags_label": "Server flags:",
+        "more": "`dd-mcp <command> -h` — details on a command.",
+        "version": "print the version and exit"
       }
     },
     "instructions": {

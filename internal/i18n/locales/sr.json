@@ -645,6 +645,14 @@
         "http": "pokreni HTTP transport na adresi (npr. 127.0.0.1:8080); podrazumevano: stdio. MCP sloj nema autentifikaciju — držite port lokalnim",
         "http_token": "zahtevaj ovaj bearer token na HTTP transportu (Authorization: Bearer <token>); obavezno za adrese koje nisu loopback. Rezervna env promenljiva: DISCODRIVE_HTTP_TOKEN",
         "lang": "jezik izlaza (en/de/es/fr/ru/sr/uk); podrazumevano: iz okruženja"
+      },
+      "usage": {
+        "tagline": "dd-mcp — DiscoDrive MCP server (stdio ili HTTP).",
+        "server_line": "  dd-mcp [opcije]              pokreni MCP server",
+        "command_line": "  dd-mcp <komanda> [opcije]    podešavanje pristupa (prijava, registracija u Claude-u)",
+        "server_flags_label": "Opcije servera:",
+        "more": "`dd-mcp <komanda> -h` — detalji o komandi.",
+        "version": "prikaži verziju i izađi"
       }
     },
     "instructions": {

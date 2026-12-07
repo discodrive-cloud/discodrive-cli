@@ -645,6 +645,14 @@
         "http": "den HTTP-Transport auf einer Adresse starten (z. B. 127.0.0.1:8080); Standard: stdio. Die MCP-Schicht hat keine Authentifizierung — halten Sie den Port lokal",
         "http_token": "dieses Bearer-Token für den HTTP-Transport verlangen (Authorization: Bearer <token>); für Nicht-Loopback-Adressen zwingend. Fallback-Umgebungsvariable: DISCODRIVE_HTTP_TOKEN",
         "lang": "Ausgabesprache (en/de/es/fr/ru/sr/uk); Standard: aus der Umgebung"
+      },
+      "usage": {
+        "tagline": "dd-mcp — der DiscoDrive-MCP-Server (stdio oder HTTP).",
+        "server_line": "  dd-mcp [Flags]              MCP-Server starten",
+        "command_line": "  dd-mcp <Befehl> [Flags]     Zugang einrichten (Anmeldung, Registrierung in Claude)",
+        "server_flags_label": "Server-Flags:",
+        "more": "`dd-mcp <Befehl> -h` — Details zu einem Befehl.",
+        "version": "Version anzeigen und beenden"
       }
     },
     "instructions": {
